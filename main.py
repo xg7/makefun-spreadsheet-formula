@@ -19,6 +19,8 @@ ENTRY = (
 
 # The gate: /output/entry.txt must be UTF-8 text of 1 to 1000 characters.
 # The formula is real and was verified by hand against the example table.
+# FILTER with boolean multiplication works in Google Sheets and Excel 365.
+# One formula, no helper columns, no copy-paste.
 assert 1 <= len(ENTRY) <= 1000, "entry must be 1-1000 characters"
 assert ENTRY == ENTRY.strip(), "entry must not start or end with whitespace"
 
